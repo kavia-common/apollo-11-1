@@ -98,6 +98,16 @@ Please read [CONTRIBUTING.md][7] before opening a pull request.
 If you are interested in compiling the original source code, check
 out [Virtual AGC][8].
 
+## Documentation wiki
+
+This repository now includes a browsable documentation wiki under [`/docs`](docs/index.md). The wiki is grounded directly in the transcribed source listings, and it links to specific files and routine/label names.
+
+Start here:
+
+- [`docs/index.md`](docs/index.md) (table of contents)
+- [`docs/overview.md`](docs/overview.md) (how this repo is organized and how to read it)
+- [`docs/diagrams.md`](docs/diagrams.md) (collected Mermaid diagrams)
+
 ## Attribution
 
 &nbsp;         | &nbsp;
